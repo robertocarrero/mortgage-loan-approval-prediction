@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
+tensorflow
+keras
+xgboost
+catboost
+huggingface-hub
+ipython
